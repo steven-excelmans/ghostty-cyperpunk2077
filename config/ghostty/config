@@ -1,0 +1,30 @@
+# Neon Cyberpunk 2077 — Ghostty Configuration
+
+# Theme
+theme = neon-cyberpunk
+
+# Font
+font-family = "JetBrainsMono Nerd Font"
+font-size = 14
+font-thicken = true
+
+# Window
+window-decoration = none
+window-padding-x = 12
+window-padding-y = 8
+window-padding-color = extend
+
+# Background
+background-opacity = 0.95
+background-blur = 20
+
+# Cursor
+cursor-style = block
+cursor-style-blink = true
+
+# Bloom shader (neon glow on bright text)
+custom-shader = shaders/bloom.glsl
+custom-shader-animation = true
+
+# Uncomment below for CRT scanlines + sweep (stacks with bloom)
+# custom-shader = shaders/scanlines.glsl

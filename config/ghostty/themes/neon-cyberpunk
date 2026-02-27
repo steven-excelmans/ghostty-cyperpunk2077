@@ -1,0 +1,31 @@
+# Neon Cyberpunk 2077 — Ghostty Color Theme
+# Palette: CP2077 aesthetic — yellow accent, cyan secondary, dark background
+
+background = #0c0c0c
+foreground = #ededed
+
+cursor-color = #fcf003
+cursor-text = #0c0c0c
+
+selection-background = #1a1a2e
+selection-foreground = #ededed
+
+# ANSI Normal
+palette = 0=#0c0c0c
+palette = 1=#ff003c
+palette = 2=#00ffd0
+palette = 3=#fcf003
+palette = 4=#00f0ff
+palette = 5=#ff00ff
+palette = 6=#00f0ff
+palette = 7=#ededed
+
+# ANSI Bright
+palette = 8=#8a8a8a
+palette = 9=#ff003c
+palette = 10=#00ffd0
+palette = 11=#fcf003
+palette = 12=#00f0ff
+palette = 13=#ff00ff
+palette = 14=#00f0ff
+palette = 15=#ffffff
