@@ -1,4 +1,5 @@
 # Neon Cyberpunk 2077 — Ghostty Configuration
+# ZDOTDIR is set by install.sh to isolate the cyberpunk zsh config to Ghostty only.
 
 # Theme
 theme = neon-cyberpunk

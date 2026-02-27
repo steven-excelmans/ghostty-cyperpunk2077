@@ -1,14 +1,16 @@
 # Neon Cyberpunk 2077 Terminal Theme
 
-A Cyberpunk 2077-inspired terminal theme for macOS with neon bloom shaders, custom prompt variants, and one-command install.
+A Cyberpunk 2077-inspired terminal theme for **Ghostty** on macOS with neon bloom shaders, custom prompt variants, and one-command install.
+
+**Ghostty-only** — your iTerm2, Terminal.app, and `~/.zshrc` are never modified. The theme is isolated to Ghostty via `ZDOTDIR`.
 
 <!-- TODO: Add screenshot -->
 
 ## Quick Install
 
 ```bash
-git clone https://github.com/yourusername/neon-terminal.git
-cd neon-terminal
+git clone https://github.com/steven-excelmans/ghostty-cyperpunk2077.git
+cd ghostty-cyperpunk2077
 ./install.sh
 ```
 
@@ -55,7 +57,7 @@ neon-scanlines    # toggles on/off, restart Ghostty to apply
 ```
 
 ### Enable Claude Code status bar
-Edit `~/.zshrc` and uncomment:
+Edit `config/zsh/zdotdir/.zshrc` in the repo and uncomment the status bar lines:
 ```bash
 NEON_STATUSBAR=1
 source "$NEON_DIR/config/zsh/cyberpunk-statusbar.zsh"
@@ -86,7 +88,7 @@ Remove the `custom-shader` line from `~/.config/ghostty/config`.
 ./install.sh uninstall
 ```
 
-Restores your original `~/.p10k.zsh`, `~/.zshrc`, and `~/.config/ghostty/` from the backup created during install.
+Restores your original `~/.config/ghostty/` from the backup created during install. Your `~/.zshrc` and `~/.p10k.zsh` are never touched.
 
 ## Requirements
 
